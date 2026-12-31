@@ -13,6 +13,11 @@ Changes are organized into the following categories:
 
 - Changes for the next release are available in development branches.
 
+## [v1.2.1] - December 31, 2026
+
+- **Changed:** App version now matches the release.
+- **Fixed:** Changelog link to the v1.2.0 release was broken.
+
 ## [v1.2.0] - January 6, 2026
 
 - **Changed:** Clean re-upload to new GitHub account for migration purposes.
@@ -25,5 +30,6 @@ Changes are organized into the following categories:
 <!-- v1.0.0 -->
 <!-- v0.0.1 -->
 
-[v1.2.0]: https://github.com/dileepadev/flutter-toolkit-site/releases/tag/v1.2.0
 [Unreleased]: https://github.com/dileepadev/flutter-toolkit-site/branches
+[v1.2.1]: https://github.com/dileepadev/flutter-toolkit-site/releases/tag/v1.2.1
+[v1.2.0]: https://github.com/dileepadev/flutter-toolkit-site/releases/tag/1.2.0
