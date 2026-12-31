@@ -1,7 +1,7 @@
 name: flutter_toolkit_site
 description: "The collection of flexible resource tools that I employ while creating, developing, and maintaining solutions."
 publish_to: "none"
-version: 1.0.0+1
+version: 1.2.1+2
 
 environment:
   sdk: ^3.10.4

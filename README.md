@@ -41,6 +41,7 @@ Deployed Website: <https://dileepadev.github.io/flutter-toolkit-site>
 > | Pre-Feature release 1 | v1.1.0 | February 16, 2023 |
 > | Feature release 1 | v1.1.1 | February 16, 2023 |
 > | Feature release 2 | v1.2.0 | January 6, 2026 |
+> | Patch release 1 | v1.2.1 | December 31, 2026 |
 >
 ### 🎉 View all releases
 
